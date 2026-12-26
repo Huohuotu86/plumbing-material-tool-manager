@@ -1,0 +1,464 @@
+{
+  "15mm PVC Pressure 45° Elbow": {
+    "itemName": "15mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 15mm",
+    "sku": "1502000",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-15mm-1502000",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c1850af1dc568b4d/Web_1200x900-PVC-Press-Elbow-10-45-Degree.jpg"
+  },
+  "15mm PVC Pressure End Cap": {
+    "itemName": "15mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 15mm",
+    "sku": "1501600",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-15mm-1501600",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/84f43d5b5cb27e21/Web_1200x900-PVC-Pressure-End-Cap-6-15mm.jpg"
+  },
+  "15mm PVC Pressure Valve Socket": {
+    "itemName": "15mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 15P x 15mm Male",
+    "sku": "1502400",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-15p-x-15mm-male-1502400",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c86fe89240361a94/Web_1200x900-PVC-Pressure-Valve-Socket-17-15P-x-15mm-Male.jpg"
+  },
+  "15mm PVC Pressure Faucet Socket": {
+    "itemName": "15mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 15P x     15mm Female",
+    "sku": "1502500",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-15p-x-15mm-1502500",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/ee33a472984be561/Web_1200x900-PVC-Pressure-Faucet-Socket-18-15P-x-15mm-Female.jpg"
+  },
+  "20mm PVC Pressure 45° Elbow": {
+    "itemName": "20mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 20mm",
+    "sku": "1502005",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-20mm-1502005",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c1850af1dc568b4d/Web_1200x900-PVC-Press-Elbow-10-45-Degree.jpg"
+  },
+  "20mm PVC Pressure End Cap": {
+    "itemName": "20mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 20mm",
+    "sku": "1501605",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-20mm-1501605",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/9b58b2e0c491edff/Web_1200x900-PVC-Pressure-End-Cap-6-20mm.jpg"
+  },
+  "20mm PVC Pressure Valve Socket": {
+    "itemName": "20mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 20P x 20mm Male",
+    "sku": "1502405",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-20p-x-20mm-male-1502405",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/9f6dbaba3242ade1/Web_1200x900-PVC-Pressure-Valve-Socket-17-20P-x-20mm-Male.jpg"
+  },
+  "20mm PVC Pressure Faucet Socket": {
+    "itemName": "20mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 20P x     20mm Female",
+    "sku": "1502505",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-20p-x-20mm-1502505",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/b4d22a641b4ce490/Web_1200x900-PVC-Pressure-Faucet-Socket-18-20P-x-20mm-Female.jpg"
+  },
+  "25mm PVC Pressure 45° Elbow": {
+    "itemName": "25mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 25mm",
+    "sku": "1502010",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-25mm-1502010",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c1850af1dc568b4d/Web_1200x900-PVC-Press-Elbow-10-45-Degree.jpg"
+  },
+  "25mm PVC Pressure End Cap": {
+    "itemName": "25mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 25mm",
+    "sku": "1501610",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-25mm-1501610",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/5a7d9be36e0074f5/Web_1200x900-PVC-Pressure-End-Cap-6-25mm.jpg"
+  },
+  "25mm PVC Pressure Valve Socket": {
+    "itemName": "25mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 25mm x     25mm Male",
+    "sku": "1502410",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-25mm-x-25mm-male-1502410",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/4bff1f456caaad2f/Web_1200x900-PVC-Pressure-Valve-Socket-17-25mm-x-25mm-Male.jpg"
+  },
+  "25mm PVC Pressure Faucet Socket": {
+    "itemName": "25mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 25P x     25mm Female",
+    "sku": "1502510",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-25p-x-25mm-1502510",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/3079caeed7d0087e/Web_1200x900-PVC-Pressure-Faucet-Socket-18-25P-x-25mm-Female.jpg"
+  },
+  "32mm PVC Pressure 45° Elbow": {
+    "itemName": "32mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 32mm",
+    "sku": "1502015",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-32mm-1502015",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/44a3d7f6014001ac/Web_1200x900-PVC-Pressure-Elbow-10-45-Degree-32mm.jpg"
+  },
+  "32mm PVC Pressure Tee": {
+    "itemName": "32mm PVC Pressure Tee",
+    "matchTitle": "PVC Pressure Tee #19 32mm",
+    "sku": "1502630",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-tee-19-32mm-1502630",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/54870457c7b88552/Web_1200x900-PVC-Pressure-Tee-19-32mm.jpg"
+  },
+  "32mm PVC Pressure End Cap": {
+    "itemName": "32mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 32mm",
+    "sku": "1501615",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-32mm-1501615",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/8e2947e68c8181f8/Web_1200x900-PVC-Pressure-End-Cap-6-32mm.jpg"
+  },
+  "32mm PVC Pressure Valve Socket": {
+    "itemName": "32mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 32P x 32mm Male",
+    "sku": "1502415",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-32p-x-32mm-male-1502415",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/af3108dce6fb7524/Web_1200x900-PVC-Pressure-Valve-Socket-17-32P-x-32mm-Male.jpg"
+  },
+  "32mm PVC Pressure Faucet Socket": {
+    "itemName": "32mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 32P x     32mm Female",
+    "sku": "1502515",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-32p-x-32mm-1502515",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/6d026f641009e02b/Web_1200x900-PVC-Pressure-Faucet-Socket-18-32P-x-32mm-Female.jpg"
+  },
+  "40mm PVC Pressure 45° Elbow": {
+    "itemName": "40mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 40mm",
+    "sku": "1502020",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-40mm-1502020",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/cec192dd33795baf/Web_1200x900-PVC-Pressure-Elbow-10-45-Degree-40mm.jpg"
+  },
+  "40mm PVC Pressure Tee": {
+    "itemName": "40mm PVC Pressure Tee",
+    "matchTitle": "PVC Pressure Tee #19 40mm",
+    "sku": "1502650",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-tee-19-40mm-1502650",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2f1705d088744a4d/Web_1200x900-PVC-Pressure-Tee-19-40mm.jpg"
+  },
+  "40mm PVC Pressure End Cap": {
+    "itemName": "40mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 40mm",
+    "sku": "1501620",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-40mm-1501620",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/f77e14ec1b1291ee/Web_1200x900-PVC-Pressure-End-Cap-6-40mm.jpg"
+  },
+  "40mm PVC Pressure Valve Socket": {
+    "itemName": "40mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 40P x 40mm Male",
+    "sku": "1502420",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-40p-x-40mm-male-1502420",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/a5e6dc116ea4aedb/Web_1200x900-PVC-Pressure-Valve-Socket-17-40P-x-40mm-Male.jpg"
+  },
+  "40mm PVC Pressure Faucet Socket": {
+    "itemName": "40mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 40P x     40mm Female",
+    "sku": "1502520",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-40p-x-40mm-1502520",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/1ffeb039b029708d/Web_1200x900-PVC-Pressure-Faucet-Socket-18-40P-x-40mm-Female.jpg"
+  },
+  "50mm PVC Pressure 45° Elbow": {
+    "itemName": "50mm PVC Pressure 45° Elbow",
+    "matchTitle": "PVC Pressure Elbow #10 45 Degree 50mm",
+    "sku": "1502025",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-elbow-10-45-degree-50mm-1502025",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/67cc92779d19ebf2/Web_1200x900-PVC-Pressure-Elbow-10-45-Degree-50mm.jpg"
+  },
+  "50mm PVC Pressure Tee": {
+    "itemName": "50mm PVC Pressure Tee",
+    "matchTitle": "PVC Pressure Tee #19 50mm",
+    "sku": "1502675",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-tee-19-50mm-1502675",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/edb462a9fcb2244e/Web_1200x900-PVC-Pressure-Tee-19-50mm.jpg"
+  },
+  "50mm PVC Pressure End Cap": {
+    "itemName": "50mm PVC Pressure End Cap",
+    "matchTitle": "PVC Pressure End Cap #6 50mm",
+    "sku": "1501625",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-end-cap-6-50mm-1501625",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/9096ce0c44de5919/Web_1200x900-PVC-Pressure-End-Cap-6-50mm.jpg"
+  },
+  "50mm PVC Pressure Valve Socket": {
+    "itemName": "50mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 50mm x     50mm Male",
+    "sku": "1502425",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-50mm-x-50mm-male-1502425",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2d49f9cddd493406/Web_1200x900-PVC-Pressure-Valve-Socket-17-50mm-x-50mm-Male.jpg"
+  },
+  "50mm PVC Pressure Faucet Socket": {
+    "itemName": "50mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 50P x     50mm Female",
+    "sku": "1502525",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-50p-x-50mm-1502525",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/e0e2a8d9d8a06180/Web_1200x900-PVC-Pressure-Faucet-Socket-18-50P-x-50mm-Female.jpg"
+  },
+  "80mm PVC Pressure Tee": {
+    "itemName": "80mm PVC Pressure Tee",
+    "matchTitle": "PVC Pressure Tee #19 80mm",
+    "sku": "1502710",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-tee-19-80mm-1502710",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/60fc23d8b0d9a1bd/Web_1200x900-PVC-Pressure-Tee-19.jpg"
+  },
+  "80mm PVC Pressure Socket": {
+    "itemName": "80mm PVC Pressure Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 80P x 80mm Male",
+    "sku": "1502435",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-80p-x-80mm-male-1502435",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/7a1a68fcc4449608/Web_1200x900-PVC-Valve-Socket-Cat-17.jpg"
+  },
+  "80mm PVC Pressure Valve Socket": {
+    "itemName": "80mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 80P x 80mm Male",
+    "sku": "1502435",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-80p-x-80mm-male-1502435",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/7a1a68fcc4449608/Web_1200x900-PVC-Valve-Socket-Cat-17.jpg"
+  },
+  "100mm PVC Pressure Valve Socket": {
+    "itemName": "100mm PVC Pressure Valve Socket",
+    "matchTitle": "PVC Pressure Valve Socket #17 100mm",
+    "sku": "1502440",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-valve-socket-17-100mm-1502440",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/7a1a68fcc4449608/Web_1200x900-PVC-Valve-Socket-Cat-17.jpg"
+  },
+  "100mm PVC Pressure Faucet Socket": {
+    "itemName": "100mm PVC Pressure Faucet Socket",
+    "matchTitle": "PVC Pressure Faucet Socket #18 100P x    100mm Female",
+    "sku": "1502540",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-pressure-faucet-socket-18-100p-x-100mm-1502540",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c20912b9041f74a0/Web_1200x900-Schedule-40-No18-PVC-Faucet-Socket.jpg"
+  },
+  "50mm HDPE Support Ring": {
+    "itemName": "50mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 50mm",
+    "sku": "1430761",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-50mm-1430761",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "56mm HDPE Support Ring": {
+    "itemName": "56mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 56mm",
+    "sku": "1430762",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-56mm-1430762",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "63mm HDPE Support Ring": {
+    "itemName": "63mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 63mm",
+    "sku": "1430763",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-63mm-1430763",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "75mm HDPE Support Ring": {
+    "itemName": "75mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 75mm",
+    "sku": "1430764",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-75mm-1430764",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "90mm HDPE Support Ring": {
+    "itemName": "90mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 90mm",
+    "sku": "1430765",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-90mm-1430765",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "110mm HDPE Support Ring": {
+    "itemName": "110mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 110mm",
+    "sku": "1430766",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-110mm-1430766",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "125mm HDPE Support Ring": {
+    "itemName": "125mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 125mm",
+    "sku": "1430767",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-125mm-1430767",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "140mm HDPE Support Ring": {
+    "itemName": "140mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 140mm",
+    "sku": "1430768",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-140mm-1430768",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "160mm HDPE Support Ring": {
+    "itemName": "160mm HDPE Support Ring",
+    "matchTitle": "Geberit HDPE Support Ring 160mm",
+    "sku": "1430769",
+    "sourceUrl": "https://www.reece.com.au/product/geberit-hdpe-support-ring-160mm-1430769",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fcb80eb9-8a68-4d79-9594-e33e240dc233/Web_1200x900/Geberit-HDPE-Support-Ring.jpg"
+  },
+  "40mm DWV 15° Bend": {
+    "itemName": "40mm DWV 15° Bend",
+    "matchTitle": "DWV Bend 40mm x 15 Degree Plain",
+    "sku": "1403015",
+    "sourceUrl": "https://www.reece.com.au/product/dwv-bend-40mm-x-15-degree-plain-1403015",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/bd791c4e-a7de-419c-b80c-f0f632cda7b7/Web_1200x900/DWV-Bend-40mm-x-15-Degree-Plain.jpg"
+  },
+  "65mm DWV Vent Cowl": {
+    "itemName": "65mm DWV Vent Cowl",
+    "matchTitle": "DWV Vent Cowl 65mm",
+    "sku": "1405060",
+    "sourceUrl": "https://www.reece.com.au/product/dwv-vent-cowl-65mm-1405060",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/97a639b14441d88d/Web_1200x900-DWV-Vent-Cowl-65mm.jpg"
+  },
+  "80mm DWV Vent Cowl": {
+    "itemName": "80mm DWV Vent Cowl",
+    "matchTitle": "DWV Vent Cowl 80mm",
+    "sku": "1405065",
+    "sourceUrl": "https://www.reece.com.au/product/dwv-vent-cowl-80mm-1405065",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/60c7051949792d20/Web_1200x900-DWV-Vent-Cowl.jpg"
+  },
+  "100mm DWV Slip Coupling": {
+    "itemName": "100mm DWV Slip Coupling",
+    "matchTitle": "DWV Repair Coupling (Slip Socket) 100mm",
+    "sku": "1407376",
+    "sourceUrl": "https://www.reece.com.au/product/dwv-repair-coupling-slip-socket-100mm-1407376",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/f7b636238f0d4868/Web_1200x900-DWV-Repair-Coupling-Slip-Socket.jpg"
+  },
+  "100mm DWV Access Coupling": {
+    "itemName": "100mm DWV Access Coupling",
+    "matchTitle": "DWV Access Coupling Threaded 100mm",
+    "sku": "1408300",
+    "sourceUrl": "https://www.reece.com.au/product/dwv-access-coupling-threaded-100mm-1408300",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/d17eb36f87b07c64/Web_1200x900-DWV-Access-Coupling-Threaded.jpg"
+  },
+  "15mm Copper Female Connector": {
+    "itemName": "15mm Copper Female Connector",
+    "matchTitle": "Sharkbite Lead Free Copper Straight      Connector 1/2\" x 15mm Female",
+    "sku": "1547035",
+    "sourceUrl": "https://www.reece.com.au/product/sharkbite-lead-free-copper-straight-connector-1547035",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/c3e2da50625d3c6b/Web_1200x900-Sharkbite-Copper-Straight-Connector-Fi.jpg"
+  },
+  "20mm Copper Male Connector": {
+    "itemName": "20mm Copper Male Connector",
+    "matchTitle": "Sharkbite Lead Free Copper Straight      Connector 3/4\" x 20mm Male",
+    "sku": "1547038",
+    "sourceUrl": "https://www.reece.com.au/product/sharkbite-lead-free-copper-straight-connector-1547038",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/075a82ab-a2dc-49d5-ae70-3bd1d71b25de/Web_1200x900/Sharkbite-Copper-Straight-Connector-Mi.jpg"
+  },
+  "16mm End Stop": {
+    "itemName": "16mm End Stop",
+    "matchTitle": "Lead Free Auspex End Stop 16mm",
+    "sku": "1546543",
+    "sourceUrl": "https://www.reece.com.au/product/lead-free-auspex-end-stop-16mm-1546543",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/cc7e8d72-70ee-42b7-80d0-ed17742406af/Web_1200x900/Auspex-End-Stop-16mm.jpg"
+  },
+  "15mm Gate Valve": {
+    "itemName": "15mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 15mm",
+    "sku": "1003200",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003200",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "20mm Gate Valve": {
+    "itemName": "20mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 20mm",
+    "sku": "1003205",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003205",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "25mm Gate Valve": {
+    "itemName": "25mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 25mm",
+    "sku": "1003220",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003220",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "32mm Gate Valve": {
+    "itemName": "32mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 32mm",
+    "sku": "1003225",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003225",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "40mm Gate Valve": {
+    "itemName": "40mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 40mm",
+    "sku": "1003230",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003230",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "50mm Gate Valve": {
+    "itemName": "50mm Gate Valve",
+    "matchTitle": "Dura Eagle Tested Gate Valve Female &    Female 50mm",
+    "sku": "1003235",
+    "sourceUrl": "https://www.reece.com.au/product/dura-eagle-tested-gate-valve-female-female-1003235",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/2ab69d0f63a545f2/Web_1200x900-Dura-Eagle-Tested-Gate-Valve-Female-Female-15mm.jpg"
+  },
+  "25mm Stop Tap": {
+    "itemName": "25mm Stop Tap",
+    "matchTitle": "Plasson Pushfit Series One Stop Tap 25mm",
+    "sku": "1410466",
+    "sourceUrl": "https://www.reece.com.au/product/plasson-pushfit-series-one-stop-tap-25mm-1410466",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/459dbfdb-236c-43c4-8c4b-7f8224f98388/Web_1200x900/Plasson-Pushfit-Stop-Tap.jpg"
+  },
+  "15mm Dual Check Valve": {
+    "itemName": "15mm Dual Check Valve",
+    "matchTitle": "Wilkins Vented Dual Check Valve          Watermark 15mm",
+    "sku": "1006738",
+    "sourceUrl": "https://www.reece.com.au/product/wilkins-vented-dual-check-valve-watermark-1006738",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/a3d360aa-efea-45c8-82f4-d1f44086840b/Web_1200x900/Wilkins-Vented-Dual-Check-Valve-Wm.jpg"
+  },
+  "20mm Dual Check Valve": {
+    "itemName": "20mm Dual Check Valve",
+    "matchTitle": "Wilkins Vented Dual Check Valve          Watermark 20mm",
+    "sku": "1006739",
+    "sourceUrl": "https://www.reece.com.au/product/wilkins-vented-dual-check-valve-watermark-1006739",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/a3d360aa-efea-45c8-82f4-d1f44086840b/Web_1200x900/Wilkins-Vented-Dual-Check-Valve-Wm.jpg"
+  },
+  "20mm Line Strainer": {
+    "itemName": "20mm Line Strainer",
+    "matchTitle": "Dura Brass Line Strainer Tested 20mm",
+    "sku": "9502861",
+    "sourceUrl": "https://www.reece.com.au/product/dura-brass-line-strainer-tested-20mm-9502861",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/5b7dcc946500d816/Web_1200x900-Dura-Brass-Line-Strainer-Tested.jpg"
+  },
+  "25mm Line Strainer": {
+    "itemName": "25mm Line Strainer",
+    "matchTitle": "Dura Brass Line Strainer Tested 25mm",
+    "sku": "9502862",
+    "sourceUrl": "https://www.reece.com.au/product/dura-brass-line-strainer-tested-25mm-9502862",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/5b7dcc946500d816/Web_1200x900-Dura-Brass-Line-Strainer-Tested.jpg"
+  },
+  "32mm Line Strainer": {
+    "itemName": "32mm Line Strainer",
+    "matchTitle": "Dura Brass Line Strainer Tested 32mm",
+    "sku": "9502863",
+    "sourceUrl": "https://www.reece.com.au/product/dura-brass-line-strainer-tested-32mm-9502863",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/5b7dcc946500d816/Web_1200x900-Dura-Brass-Line-Strainer-Tested.jpg"
+  },
+  "50mm Line Strainer": {
+    "itemName": "50mm Line Strainer",
+    "matchTitle": "Dura Brass Line Strainer Tested 50mm",
+    "sku": "9502865",
+    "sourceUrl": "https://www.reece.com.au/product/dura-brass-line-strainer-tested-50mm-9502865",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/5b7dcc946500d816/Web_1200x900-Dura-Brass-Line-Strainer-Tested.jpg"
+  },
+  "90mm Stormwater 45° Junction": {
+    "itemName": "90mm Stormwater 45° Junction",
+    "matchTitle": "PVC Stormwater Junction 45 Degree Plain  (OB) 90mm",
+    "sku": "1500210",
+    "sourceUrl": "https://www.reece.com.au/product/pvc-stormwater-junction-45-degree-plain-ob-90mm-1500210",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/181d23be9f45ce35/Web_1200x900-PVC-Stormwater-Junction-45-Degree-Plain-OB.jpg"
+  },
+  "20mm Poly Female Adaptor": {
+    "itemName": "20mm Poly Female Adaptor",
+    "matchTitle": "Lead Free Auspex Poly x Female Wingback  Adaptor 20mm x 3/4\"",
+    "sku": "1546514",
+    "sourceUrl": "https://www.reece.com.au/product/lead-free-auspex-poly-x-female-wingback-adaptor-1546514",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/asset/fe43ec2b-5410-44aa-ad4f-ca348d91195b/Web_1200x900/Auspex-Poly-x-Female-Wingback-Adaptor-20mm-x-3-4.jpg"
+  },
+  "1200mm Gas Bayonet Hose": {
+    "itemName": "1200mm Gas Bayonet Hose",
+    "matchTitle": "Flexible Hose 10mm (1/2\") Gas (Bayonet x Male) 1200mm",
+    "sku": "107432",
+    "sourceUrl": "https://www.reece.com.au/product/flexible-hose-10mm-1-2-gas-bayonet-x-male-107432",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/4ad172eb5948adb9/Web_1200x900-Flexible-Hose-10mm-1-2-Gas-Bay-x-Mi.jpg"
+  },
+  "25mm Pipe Insulation": {
+    "itemName": "25mm Pipe Insulation",
+    "matchTitle": "Solar Pipe Insulation 25mm x 13mm Wall   2mtr",
+    "sku": "1909958",
+    "sourceUrl": "https://www.reece.com.au/product/solar-pipe-insulation-25mm-x-13mm-wall-2mtr-1909958",
+    "imageUrl": "https://digitalassets.reecegroup.com.au/m/b523ba17d5404622/Web_1200x900-Solar-Pipe-Insulation-2mtr.jpg"
+  }
+}
